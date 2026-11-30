@@ -2,7 +2,7 @@
 
 <img alt="Logo" src="graphics/icon.webp" width="120" />
 
-<a href="https://www.youtube.com/watch?v=B-NOvCnoSBo"><img alt='Get it on Lizard Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' height=80/></a> <a href="https://www.youtube.com/watch?v=B-NOvCnoSBo"><img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on Liz-Droid" height=80/></a> <a href="https://www.youtube.com/watch?v=B-NOvCnoSBo"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it on LizzyOnDroid" height=80/></a>
+<a href="https://www.youtube.com/watch?v=B-NOvCnoSBo"><img alt='Get it on Lizard Play' src='graphics/lizardplay.png' height=80/></a> <a href="https://www.youtube.com/watch?v=B-NOvCnoSBo"><img src="graphics/lizdroid.png" alt="Get it on Liz-Droid" height=80/></a> <a href="https://www.youtube.com/watch?v=B-NOvCnoSBo"><img src="graphics/lizzyondroid.png" alt="Get it on LizzyOnDroid" height=80/></a>
 
 Introducing LZRD Keyboard – your go-to solution for effortless and efficient lizard insertion. Experience a seamless lizarding experience designed to cater to all your lizard needs, whether communicating with humans or lizard.
 
